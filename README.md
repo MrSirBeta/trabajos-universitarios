@@ -14,6 +14,7 @@ Este repositorio reúne trabajos universitarios de programación, bases de datos
 - [MATLAB](universidad/matlab/): ejercicios de electrónica, control, instrumentación y robótica.
 - [Arduino y ESP32](universidad/arduino/): prácticas con sensores, motores, comunicaciones y proyectos de robótica.
 - [Simulación de Sistemas](universidad/simulacion-de-sistemas/): prácticas y evaluaciones en R, Python, Jupyter, Excel y VBA.
+- [Dinámica de Sistemas](universidad/dinamica-de-sistemas/): modelos de simulación, diagramas causales y de flujos, políticas, déficit, corrupción y retardos.
 - [Sistemas de Información](universidad/sistemas-de-informacion/): modelado jerárquico de escenarios mediante XML.
 - [Evaluaciones](universidad/evaluaciones/): examen.
 
