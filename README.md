@@ -17,4 +17,4 @@ Este repositorio reúne trabajos universitarios de programación, bases de datos
 - El archivo `.R` se puede ejecutar en R o RStudio.
 - Algunas prácticas instalan librerías o leen datos desde enlaces externos; revisa las primeras celdas del notebook y asegúrate de tener acceso a las fuentes antes de ejecutarlo.
 
-Los archivos se agrupan por temática y conservan el contenido de las entregas.
+El contenido corresponde a ejercicios y entregas académicas organizados por tema.
