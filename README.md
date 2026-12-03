@@ -11,6 +11,7 @@ Este repositorio reúne trabajos universitarios de programación, bases de datos
 - [Big Data](universidad/big-data/): prácticas de Hadoop y procesamiento tipo MapReduce en Google Colab.
 - [Programación en R](universidad/programacion-r/): ejercicio de caché de matrices.
 - [Python básico](universidad/python-basico/): ejercicios iniciales de operaciones, geometría, condicionales, ciclos, textos, listas, matrices y diccionarios. Las respuestas están separadas por ejercicio dentro de un ZIP.
+- [Códigos varios](universidad/codigos-varios/): notebooks de Python sobre simulación, Monte Carlo, generación de números seudoaleatorios y análisis estadístico.
 - [MATLAB](universidad/matlab/): ejercicios de electrónica, control, instrumentación y robótica.
 - [Arduino y ESP32](universidad/arduino/): prácticas con sensores, motores, comunicaciones y proyectos de robótica.
 - [Simulación de Sistemas](universidad/simulacion-de-sistemas/): prácticas y evaluaciones en R, Python, Jupyter, Excel y VBA.
