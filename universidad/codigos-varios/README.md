@@ -1,15 +1,12 @@
-# Códigos varios
+# Notebooks organizados por tema
 
-Colección de notebooks de Python desarrollados en distintos momentos. Reúne ejercicios de simulación, métodos de Monte Carlo, generación de números seudoaleatorios y análisis estadístico. Se conservó el contenido de los notebooks; solo se organizaron los nombres de archivo y se añadieron estas descripciones.
+Esta sección reúne ejercicios académicos de Python. Cada carpeta corresponde al tema principal del código e incluye una introducción propia.
 
-## Notebooks
+## Temas
 
-- `simulacion-reservas-hotel.ipynb`: simulación de reservas para un hotel, con costos variables, ausencias, sobreventa y análisis de utilidades.
-- `integral-montecarlo-ejemplo-2.ipynb`: aproximación de una integral definida mediante Monte Carlo y comparación con integración numérica.
-- `integral-montecarlo-ejemplo-3.ipynb`: segundo ejercicio de aproximación de integrales mediante Monte Carlo.
-- `generador-lineal-congruente.ipynb`: secuencia seudoaleatoria con un generador lineal congruente y visualización de resultados.
-- `prueba-aleatoriedad-baloto.ipynb`: frecuencias y prueba de uniformidad Chi-cuadrado sobre resultados históricos del Baloto. El notebook espera que se cargue el archivo `baloto.txt`.
+- [Reservas y sobreventa de hotel](reservas-y-sobreventa-hotel/): simulación de reservas, ausencias, sobreventa y utilidades.
+- [Integrales por Monte Carlo](integrales-por-montecarlo/): dos ejercicios de estimación de integrales y comparación numérica.
+- [Generador lineal congruente](generador-lineal-congruente/): generación y visualización de secuencias seudoaleatorias.
+- [Prueba de aleatoriedad del Baloto](prueba-de-aleatoriedad-baloto/): frecuencias de sorteos y prueba de uniformidad chi-cuadrado.
 
-## Para abrirlos
-
-Se pueden abrir con Jupyter Notebook o Google Colab. Los notebooks de Monte Carlo usan bibliotecas de Python como NumPy, Matplotlib y SciPy; el ejercicio de reservas también utiliza módulos de estadística. No se ejecutaron ni se modificó el código original.
+Los notebooks se conservan como material académico original; no se ejecutó su código. Cada carpeta describe sus archivos y los requisitos de datos o bibliotecas que necesita.
