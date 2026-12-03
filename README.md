@@ -1,20 +1,26 @@
 # Repositorio académico
 
-Este repositorio reúne trabajos universitarios de programación, bases de datos, análisis de datos y Big Data. Los archivos están agrupados por tema para facilitar la consulta de cada ejercicio. La mayoría son notebooks de Jupyter/Google Colab; también se incluye un script de R. En los trabajos en equipo se conservan los nombres y créditos indicados dentro de cada notebook.
+Este repositorio reúne trabajos universitarios de programación, bases de datos, análisis de datos, Big Data, electrónica y robótica. Los archivos están organizados por tema para facilitar la consulta. Incluye notebooks de Jupyter/Google Colab, scripts de R y MATLAB, proyectos de Arduino y ESP32, además de datos y material de apoyo. En los trabajos en equipo se conservan los nombres y créditos indicados dentro de cada proyecto.
 
 ## Organización
 
 ### Universidad
+
 - [Análisis de datos](universidad/analisis-de-datos/): análisis de variables y reporte académico.
 - [Bases de datos y análisis](universidad/bases-de-datos/): exploración de datos sobre lesiones fatales y causas externas.
 - [Big Data](universidad/big-data/): prácticas de Hadoop y procesamiento tipo MapReduce en Google Colab.
 - [Programación en R](universidad/programacion-r/): ejercicio de caché de matrices.
+- [MATLAB](universidad/matlab/): ejercicios de electrónica, control, instrumentación y robótica.
+- [Arduino y ESP32](universidad/arduino/): prácticas con sensores, motores, comunicaciones y proyectos de robótica.
 - [Evaluaciones](universidad/evaluaciones/): examen.
 
 ## Cómo abrir los archivos
 
-- Los archivos `.ipynb` se pueden abrir con Jupyter Notebook o Google Colab.
-- El archivo `.R` se puede ejecutar en R o RStudio.
-- Algunas prácticas instalan librerías o leen datos desde enlaces externos; revisa las primeras celdas del notebook y asegúrate de tener acceso a las fuentes antes de ejecutarlo.
+- Los archivos .ipynb se pueden abrir con Jupyter Notebook o Google Colab.
+- Los archivos .R se pueden ejecutar en R o RStudio.
+- Los paquetes ZIP de MATLAB y Arduino se descargan y descomprimen; cada carpeta contiene una guía de contenido y uso.
+- Los scripts .m se abren en MATLAB; los .mlx requieren MATLAB Live Editor.
+- Los sketches .ino se abren en Arduino IDE. Revisa las placas y bibliotecas necesarias antes de cargarlos al hardware.
+- Algunas prácticas leen datos desde fuentes externas o requieren comunicación con una placa; revisa las primeras instrucciones de cada proyecto antes de ejecutarlo.
 
 El contenido corresponde a ejercicios y entregas académicas organizados por tema.
